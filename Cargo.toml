@@ -1,0 +1,8 @@
+[package]
+name = "Chatroom"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.31"
+native-tls = "0.2"
